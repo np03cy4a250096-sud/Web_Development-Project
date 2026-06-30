@@ -1,11 +1,273 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Library Management System</title>
 </head>
+
 <body>
-    <h1>Library Management System</h1>
+
+<h1 align="center">LIBRARY MANAGEMENT SYSTEM</h1>
+<hr>
+
+<table border="1" width="100%" cellpadding="10">
+
+<tr>
+
+<!-- LEFT SIDE -->
+
+<td width="30%" valign="top">
+
+<h2>Admin Login</h2>
+
+<form>
+
+Username<br>
+<input type="text" required><br><br>
+
+Password<br>
+<input type="password" required><br><br>
+
+<input type="submit" value="Login">
+
+</form>
+
+<hr>
+
+<h2>Add / Edit Book</h2>
+
+<form>
+
+Book Title<br>
+<input type="text" required><br><br>
+
+Author<br>
+
+<select>
+<option>Select Author</option>
+<option>J.K. Rowling</option>
+<option>James Clear</option>
+<option>Paulo Coelho</option>
+</select>
+
+<br><br>
+
+Genre<br>
+
+<select>
+<option>Select Genre</option>
+<option>Fantasy</option>
+<option>Novel</option>
+<option>Science</option>
+<option>History</option>
+<option>Self Help</option>
+</select>
+
+<br><br>
+
+Stock Quantity<br>
+<input type="number" min="0" required>
+
+<br><br>
+
+Book Cover<br>
+<input type="file">
+
+<br><br>
+
+<input type="submit" value="Save Book">
+
+</form>
+
+<hr>
+
+<h2>Add Author</h2>
+
+<form>
+
+Author Name<br>
+<input type="text" required>
+
+<br><br>
+
+Biography<br>
+
+<textarea rows="5" cols="25"></textarea>
+
+<br><br>
+
+<input type="submit" value="Save Author">
+
+</form>
+
+<hr>
+
+<h2>Add Genre</h2>
+
+<form>
+
+Genre Name<br>
+
+<input type="text" required>
+
+<br><br>
+
+<input type="submit" value="Save Genre">
+
+</form>
+
+</td>
+
+<!-- RIGHT SIDE -->
+
+<td valign="top">
+
+<h2>Book List</h2>
+
+Search Book
+<input type="text">
+
+Genre
+
+<select>
+<option>All Genres</option>
+<option>Fantasy</option>
+<option>Science</option>
+<option>Novel</option>
+<option>History</option>
+</select>
+
+<br><br>
+
+<table border="1" width="100%">
+
+<tr>
+<th>Cover</th>
+<th>Title</th>
+<th>Author</th>
+<th>Genre</th>
+<th>Stock</th>
+</tr>
+
+<tr>
+
+<td>
+    <img src="https://m.media-amazon.com/images/M/MV5BMTU0MDk3NzkwNF5BMl5BanBnXkFtZTcwNzUzMTI2OA@@._V1_.jpg" width="80" height="100">
+</td>
+
+<td>Harry Potter</td>
+<td>J.K. Rowling</td>
+<td>Fantasy</td>
+<td>15</td>
+
+</tr>
+
+<tr bgcolor="red">
+
+<td>
+<img src="https://knorishblobstorage-cbbeebf4h6dudbf2.z01.azurefd.net/public/62a0cb1d-cf59-45d8-94e6-0f7b3b81b247/builderv3/18052024/zaw4c.png" width="80" height="100">
+</td>
+
+<td>Atomic Habits</td>
+<td>James Clear</td>
+<td>Self Help</td>
+<td>3</td>
+
+</tr>
+
+<tr>
+
+<td>
+<img src="https://m.media-amazon.com/images/I/81ZtAPCqyGL._AC_UF1000,1000_QL80_.jpg" width="80" height="100">
+</td>
+
+<td>The Alchemist</td>
+<td>Paulo Coelho</td>
+<td>Novel</td>
+<td>12</td>
+
+</tr>
+
+</table>
+
+<hr>
+
+<h2>Book Details</h2>
+
+<img src="https://m.media-amazon.com/images/M/MV5BMTU0MDk3NzkwNF5BMl5BanBnXkFtZTcwNzUzMTI2OA@@._V1_.jpg" width="150" height="200">
+
+<p><b>Title:</b> Harry Potter</p>
+
+<p><b>Author:</b> J.K. Rowling</p>
+
+<p><b>Genre:</b> Fantasy</p>
+
+<p><b>Stock:</b> 15</p>
+
+<hr>
+
+<h2>Author List</h2>
+
+<table border="1" width="40%">
+
+<tr>
+<th>Author</th>
+<th>Biography</th>
+</tr>
+
+<tr>
+<td>J.K. Rowling</td>
+<td>British author famous for Harry Potter.</td>
+</tr>
+
+<tr>
+<td>James Clear</td>
+<td>Author of Atomic Habits.</td>
+</tr>
+
+<tr>
+<td>Paulo Coelho</td>
+<td>Brazilian novelist.</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>Genre List</h2>
+
+<table border="1" width="8%">
+
+<tr>
+<th>Genre</th>
+</tr>
+
+<tr>
+<td>Fantasy</td>
+</tr>
+
+<tr>
+<td>Novel</td>
+</tr>
+
+<tr>
+<td>Science</td>
+</tr>
+
+<tr>
+<td>History</td>
+</tr>
+
+<tr>
+<td>Self Help</td>
+</tr>
+
+</table>
+
+</td>
+
+</tr>
+
+</table>
+
 </body>
 </html>
