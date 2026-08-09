@@ -1,273 +1,530 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Library Management System</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<h1 align="center">LIBRARY MANAGEMENT SYSTEM</h1>
-<hr>
+<h1>LIBRARY MANAGEMENT SYSTEM</h1>
 
-<table border="1" width="100%" cellpadding="10">
 
-<tr>
+<!-- =====================================================
+     LOGIN SECTION
+===================================================== -->
 
-<!-- LEFT SIDE -->
+<div id="loginSection">
 
-<td width="30%" valign="top">
+    <h2>Admin Login</h2>
 
-<h2>Admin Login</h2>
+    <form id="loginForm">
 
-<form>
+        <label>Username</label>
 
-Username<br>
-<input type="text" required><br><br>
+        <input
+            type="text"
+            id="username"
+            required
+        >
 
-Password<br>
-<input type="password" required><br><br>
 
-<input type="submit" value="Login">
+        <label>Password</label>
 
-</form>
+        <input
+            type="password"
+            id="password"
+            required
+        >
 
-<hr>
 
-<h2>Add / Edit Book</h2>
+        <input
+            type="submit"
+            value="Login"
+        >
 
-<form>
+        <p id="error"></p>
 
-Book Title<br>
-<input type="text" required><br><br>
+    </form>
 
-Author<br>
+</div>
 
-<select>
-<option>Select Author</option>
-<option>J.K. Rowling</option>
-<option>James Clear</option>
-<option>Paulo Coelho</option>
-</select>
 
-<br><br>
 
-Genre<br>
+<!-- =====================================================
+     LIBRARY SECTION
+     Initially hidden
+===================================================== -->
 
-<select>
-<option>Select Genre</option>
-<option>Fantasy</option>
-<option>Novel</option>
-<option>Science</option>
-<option>History</option>
-<option>Self Help</option>
-</select>
+<div id="librarySection">
 
-<br><br>
+    <div class="layout">
 
-Stock Quantity<br>
-<input type="number" min="0" required>
 
-<br><br>
+        <!-- =================================================
+             LEFT SIDE
+        ================================================= -->
 
-Book Cover<br>
-<input type="file">
+        <div class="leftPanel">
 
-<br><br>
+            <h2>Add / Edit Book</h2>
 
-<input type="submit" value="Save Book">
 
-</form>
+            <!-- ADD BOOK -->
 
-<hr>
+            <form id="bookForm">
 
-<h2>Add Author</h2>
+                <label>Book Title</label>
 
-<form>
+                <input
+                    type="text"
+                    required
+                >
 
-Author Name<br>
-<input type="text" required>
 
-<br><br>
+                <label>Author</label>
 
-Biography<br>
+                <select>
 
-<textarea rows="5" cols="25"></textarea>
+                    <option>Select Author</option>
 
-<br><br>
+                    <option>J.K. Rowling</option>
 
-<input type="submit" value="Save Author">
+                    <option>James Clear</option>
 
-</form>
+                    <option>Paulo Coelho</option>
 
-<hr>
+                </select>
 
-<h2>Add Genre</h2>
 
-<form>
+                <label>Genre</label>
 
-Genre Name<br>
+                <select>
 
-<input type="text" required>
+                    <option>Select Genre</option>
 
-<br><br>
+                    <option>Fantasy</option>
 
-<input type="submit" value="Save Genre">
+                    <option>Novel</option>
 
-</form>
+                    <option>Science</option>
 
-</td>
+                    <option>History</option>
 
-<!-- RIGHT SIDE -->
+                    <option>Self Help</option>
 
-<td valign="top">
+                </select>
 
-<h2>Book List</h2>
 
-Search Book
-<input type="text">
+                <label>Stock Quantity</label>
 
-Genre
+                <input
+                    type="number"
+                    min="0"
+                    required
+                >
 
-<select>
-<option>All Genres</option>
-<option>Fantasy</option>
-<option>Science</option>
-<option>Novel</option>
-<option>History</option>
-</select>
 
-<br><br>
+                <label>Book Cover</label>
 
-<table border="1" width="100%">
+                <input type="file">
 
-<tr>
-<th>Cover</th>
-<th>Title</th>
-<th>Author</th>
-<th>Genre</th>
-<th>Stock</th>
-</tr>
 
-<tr>
+                <input
+                    type="submit"
+                    value="Save Book"
+                >
 
-<td>
-    <img src="https://m.media-amazon.com/images/M/MV5BMTU0MDk3NzkwNF5BMl5BanBnXkFtZTcwNzUzMTI2OA@@._V1_.jpg" width="80" height="100">
-</td>
+            </form>
 
-<td>Harry Potter</td>
-<td>J.K. Rowling</td>
-<td>Fantasy</td>
-<td>15</td>
 
-</tr>
+            <hr>
 
-<tr bgcolor="red">
 
-<td>
-<img src="https://knorishblobstorage-cbbeebf4h6dudbf2.z01.azurefd.net/public/62a0cb1d-cf59-45d8-94e6-0f7b3b81b247/builderv3/18052024/zaw4c.png" width="80" height="100">
-</td>
+            <!-- =================================================
+                 ADD AUTHOR
+            ================================================= -->
 
-<td>Atomic Habits</td>
-<td>James Clear</td>
-<td>Self Help</td>
-<td>3</td>
+            <h2>Add Author</h2>
 
-</tr>
+            <form>
 
-<tr>
+                <label>Author Name</label>
 
-<td>
-<img src="https://m.media-amazon.com/images/I/81ZtAPCqyGL._AC_UF1000,1000_QL80_.jpg" width="80" height="100">
-</td>
+                <input
+                    type="text"
+                    required
+                >
 
-<td>The Alchemist</td>
-<td>Paulo Coelho</td>
-<td>Novel</td>
-<td>12</td>
 
-</tr>
+                <label>Biography</label>
 
-</table>
+                <textarea rows="5"></textarea>
 
-<hr>
 
-<h2>Book Details</h2>
+                <input
+                    type="submit"
+                    value="Save Author"
+                >
 
-<img src="https://m.media-amazon.com/images/M/MV5BMTU0MDk3NzkwNF5BMl5BanBnXkFtZTcwNzUzMTI2OA@@._V1_.jpg" width="150" height="200">
+            </form>
 
-<p><b>Title:</b> Harry Potter</p>
 
-<p><b>Author:</b> J.K. Rowling</p>
+            <hr>
 
-<p><b>Genre:</b> Fantasy</p>
 
-<p><b>Stock:</b> 15</p>
+            <!-- =================================================
+                 ADD GENRE
+            ================================================= -->
 
-<hr>
+            <h2>Add Genre</h2>
 
-<h2>Author List</h2>
+            <form>
 
-<table border="1" width="40%">
+                <label>Genre Name</label>
 
-<tr>
-<th>Author</th>
-<th>Biography</th>
-</tr>
+                <input
+                    type="text"
+                    required
+                >
 
-<tr>
-<td>J.K. Rowling</td>
-<td>British author famous for Harry Potter.</td>
-</tr>
 
-<tr>
-<td>James Clear</td>
-<td>Author of Atomic Habits.</td>
-</tr>
+                <input
+                    type="submit"
+                    value="Save Genre"
+                >
 
-<tr>
-<td>Paulo Coelho</td>
-<td>Brazilian novelist.</td>
-</tr>
+            </form>
 
-</table>
+        </div>
 
-<hr>
 
-<h2>Genre List</h2>
 
-<table border="1" width="8%">
+        <!-- =================================================
+             RIGHT SIDE
+        ================================================= -->
 
-<tr>
-<th>Genre</th>
-</tr>
+        <div class="rightPanel">
 
-<tr>
-<td>Fantasy</td>
-</tr>
 
-<tr>
-<td>Novel</td>
-</tr>
+            <!-- SEARCH -->
 
-<tr>
-<td>Science</td>
-</tr>
+            <h2>Search Book</h2>
 
-<tr>
-<td>History</td>
-</tr>
 
-<tr>
-<td>Self Help</td>
-</tr>
+            <div class="searchArea">
 
-</table>
+                <input
+                    type="text"
+                    id="searchBox"
+                    placeholder="Enter Book Name"
+                >
 
-</td>
 
-</tr>
+                <input
+                    type="button"
+                    value="Search"
+                    onclick="searchBook()"
+                >
 
-</table>
+            </div>
+
+
+
+            <!-- =================================================
+                 SEARCH RESULT
+
+                 This is hidden initially.
+                 It appears only after searching.
+            ================================================= -->
+
+            <div id="searchResult">
+
+
+                <h2>Book List</h2>
+
+
+                <!-- GENRE FILTER -->
+
+                <label>Genre</label>
+
+                <select id="genreFilter">
+
+                    <option value="All">All Genres</option>
+
+                    <option value="Fantasy">Fantasy</option>
+
+                    <option value="Science">Science</option>
+
+                    <option value="Novel">Novel</option>
+
+                    <option value="History">History</option>
+
+                    <option value="Self Help">Self Help</option>
+
+                </select>
+
+
+                <br>
+                <br>
+
+
+
+                <!-- =================================================
+                     BOOK TABLE
+                ================================================= -->
+
+                <table class="bookTable">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Cover</th>
+
+                            <th>Title</th>
+
+                            <th>Author</th>
+
+                            <th>Genre</th>
+
+                            <th>Stock</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+
+                        <!-- BOOK 1 -->
+
+                        <tr id="book1">
+
+                            <td>
+
+                                <img
+                                    src="https://m.media-amazon.com/images/M/MV5BMTU0MDk3NzkwNF5BMl5BanBnXkFtZTcwNzUzMTI2OA@@._V1_.jpg"
+                                    alt="Harry Potter"
+                                >
+
+                            </td>
+
+
+                            <td>Harry Potter</td>
+
+                            <td>J.K. Rowling</td>
+
+                            <td>Fantasy</td>
+
+                            <td>15</td>
+
+                        </tr>
+
+
+
+                        <!-- BOOK 2 -->
+
+                        <tr
+                            id="book2"
+                            class="lowStock"
+                        >
+
+                            <td>
+
+                                <img
+                                    src="https://m.media-amazon.com/images/I/81wgcld4wxL.jpg"
+                                    alt="Atomic Habits"
+                                >
+
+                            </td>
+
+
+                            <td>Atomic Habits</td>
+
+                            <td>James Clear</td>
+
+                            <td>Self Help</td>
+
+                            <td>3</td>
+
+                        </tr>
+
+
+
+                        <!-- BOOK 3 -->
+
+                        <tr id="book3">
+
+                            <td>
+
+                                <img
+                                    src="https://m.media-amazon.com/images/I/81ZtAPCqyGL._AC_UF1000,1000_QL80_.jpg"
+                                    alt="The Alchemist"
+                                >
+
+                            </td>
+
+
+                            <td>The Alchemist</td>
+
+                            <td>Paulo Coelho</td>
+
+                            <td>Novel</td>
+
+                            <td>12</td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+
+
+                <!-- =================================================
+                     BOOK DETAILS
+                ================================================= -->
+
+                <hr>
+
+                <h2>Book Details</h2>
+
+
+                <div id="bookDetails">
+
+                    <p>
+                        Search a book to view details.
+                    </p>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     AUTHOR LIST
+                ================================================= -->
+
+                <hr>
+
+                <h2>Author List</h2>
+
+
+                <table class="normalTable">
+
+                    <tr>
+
+                        <th>Author</th>
+
+                        <th>Biography</th>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>J.K. Rowling</td>
+
+                        <td>
+                            British author famous for Harry Potter.
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>James Clear</td>
+
+                        <td>
+                            Author of Atomic Habits.
+                        </td>
+
+                    </tr>
+
+
+                    <tr>
+
+                        <td>Paulo Coelho</td>
+
+                        <td>
+                            Brazilian novelist.
+                        </td>
+
+                    </tr>
+
+                </table>
+
+
+
+                <!-- =================================================
+                     GENRE LIST
+                ================================================= -->
+
+                <hr>
+
+                <h2>Genre List</h2>
+
+
+                <table class="normalTable">
+
+                    <tr>
+
+                        <th>Genre</th>
+
+                    </tr>
+
+
+                    <tr>
+                        <td>Fantasy</td>
+                    </tr>
+
+
+                    <tr>
+                        <td>Novel</td>
+                    </tr>
+
+
+                    <tr>
+                        <td>Science</td>
+                    </tr>
+
+
+                    <tr>
+                        <td>History</td>
+                    </tr>
+
+
+                    <tr>
+                        <td>Self Help</td>
+                    </tr>
+
+                </table>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script src="script.js"></script>
 
 </body>
+
 </html>
